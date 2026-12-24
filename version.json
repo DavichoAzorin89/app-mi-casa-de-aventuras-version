@@ -1,11 +1,10 @@
 {
-  "build": 1005,
-  "version": "0.1.5",
-  "apk": "https://raw.githubusercontent.com/DavichoAzorin89/app-mi-casa-de-aventuras-version/apk/MiCasaDeAventuras-0.1.5.apk",
-  "sha256": "51ce1f8974606050f57232d7886c0edbddb93d4763de69d8429b127ba9a12fe5",
+  "build": 1006,
+  "version": "0.1.6",
+  "apk": "https://raw.githubusercontent.com/DavichoAzorin89/app-mi-casa-de-aventuras-version/apk/MiCasaDeAventuras-0.1.6.apk",
+  "sha256": "0fc2eaba80339acc9d066c41a8cb1844207bca9cc91ee867e0a467e708c8857b",
   "bytes": 1246609,
   "novedades": [
-    "Primera versión con actualizaciones automáticas",
-    "Asistencia, retiros, informe diario, mensajes, calendario y cobros, con datos de prueba"
+    "Comprobación del sistema de actualizaciones: si lees esto, funciona"
   ]
 }

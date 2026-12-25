@@ -1,14 +1,15 @@
 {
-  "build": 1008,
-  "version": "0.1.8",
-  "apk": "https://raw.githubusercontent.com/DavichoAzorin89/app-mi-casa-de-aventuras-version/apk/MiCasaDeAventuras-0.1.8.apk",
-  "sha256": "beb9cdc1ab83486a90c7a7090c60e17b65dabe5a876ee30c789b6fef9d2a189a",
+  "build": 1009,
+  "version": "0.1.9",
+  "apk": "https://raw.githubusercontent.com/DavichoAzorin89/app-mi-casa-de-aventuras-version/apk/MiCasaDeAventuras-0.1.9.apk",
+  "sha256": "496754543c3063bade02a8be1614657f0a38946a78ec903c87e75e532c7cf7a5",
   "bytes": 1262993,
   "novedades": [
-    "Cobros ahora se llama Finanzas, con Compromisos de pago, Mantenedor de cobros y Mantenedor de beneficios",
-    "Los planes y beneficios calculan solos el monto de cada familia",
-    "Convenios: separa lo que paga la empresa de lo que paga la familia",
-    "Gráficos de ingresos y deuda, y descarga en Excel",
-    "Las familias ven en Inicio lo que vence y lo atrasado"
+    "Los mensajes a una familia ya no llegan por error a todo el curso",
+    "Una familia al día no aparece atrasada si falta el pago de la empresa",
+    "Aviso de alergias antes de enviar lo que comió un niño",
+    "No se aceptan temperaturas ni siestas imposibles",
+    "Si un niño entra a mitad de mes, eliges cómo cobrarle",
+    "Al cambiar un precio, eliges desde qué mes rige"
   ]
 }

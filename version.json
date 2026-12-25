@@ -1,15 +1,12 @@
 {
-  "build": 1009,
-  "version": "0.1.9",
-  "apk": "https://raw.githubusercontent.com/DavichoAzorin89/app-mi-casa-de-aventuras-version/apk/MiCasaDeAventuras-0.1.9.apk",
-  "sha256": "496754543c3063bade02a8be1614657f0a38946a78ec903c87e75e532c7cf7a5",
-  "bytes": 1262993,
+  "build": 1010,
+  "version": "0.1.10",
+  "apk": "https://raw.githubusercontent.com/DavichoAzorin89/app-mi-casa-de-aventuras-version/apk/MiCasaDeAventuras-0.1.10.apk",
+  "sha256": "0afa70d6c559765271bf891f325ecee655ff70cdf191f3892a896b8c518bf8ab",
+  "bytes": 1267089,
   "novedades": [
-    "Los mensajes a una familia ya no llegan por error a todo el curso",
-    "Una familia al día no aparece atrasada si falta el pago de la empresa",
-    "Aviso de alergias antes de enviar lo que comió un niño",
-    "No se aceptan temperaturas ni siestas imposibles",
-    "Si un niño entra a mitad de mes, eliges cómo cobrarle",
-    "Al cambiar un precio, eliges desde qué mes rige"
+    "En Compromisos de pago eliges desde qué mes y hasta qué mes mirar",
+    "Nuevo estado «No pagado», que reúne todo lo que deben las familias",
+    "Con más de un mes, ves un resumen por niño con su deuda total"
   ]
 }

@@ -1,15 +1,14 @@
 {
-  "build": 1007,
-  "version": "0.1.7",
-  "apk": "https://raw.githubusercontent.com/DavichoAzorin89/app-mi-casa-de-aventuras-version/apk/MiCasaDeAventuras-0.1.7.apk",
-  "sha256": "bab82b583d0bac8ed7bf4e7e0a178762659076ae675a61589f1af7d88f6e55b8",
-  "bytes": 1250705,
+  "build": 1008,
+  "version": "0.1.8",
+  "apk": "https://raw.githubusercontent.com/DavichoAzorin89/app-mi-casa-de-aventuras-version/apk/MiCasaDeAventuras-0.1.8.apk",
+  "sha256": "beb9cdc1ab83486a90c7a7090c60e17b65dabe5a876ee30c789b6fef9d2a189a",
+  "bytes": 1262993,
   "novedades": [
-    "Marcar ausente ya no borra un retiro sin preguntar",
-    "Antes de enviar informes a varias familias, muestra a quiénes llegan",
-    "Lo que escribes en un informe se guarda solo, aunque cierres la ventana",
-    "Los errores se ven en cada campo y los avisos ya no tapan botones",
-    "Menú con Mural, Mensajes, Calendario, Cursos y Educadores",
-    "El botón atrás del teléfono ya no saca de la aplicación"
+    "Cobros ahora se llama Finanzas, con Compromisos de pago, Mantenedor de cobros y Mantenedor de beneficios",
+    "Los planes y beneficios calculan solos el monto de cada familia",
+    "Convenios: separa lo que paga la empresa de lo que paga la familia",
+    "Gráficos de ingresos y deuda, y descarga en Excel",
+    "Las familias ven en Inicio lo que vence y lo atrasado"
   ]
 }

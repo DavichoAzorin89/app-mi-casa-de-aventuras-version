@@ -1,12 +1,13 @@
 {
-  "build": 1010,
-  "version": "0.1.10",
-  "apk": "https://raw.githubusercontent.com/DavichoAzorin89/app-mi-casa-de-aventuras-version/apk/MiCasaDeAventuras-0.1.10.apk",
-  "sha256": "0afa70d6c559765271bf891f325ecee655ff70cdf191f3892a896b8c518bf8ab",
+  "build": 1011,
+  "version": "0.1.11",
+  "apk": "https://raw.githubusercontent.com/DavichoAzorin89/app-mi-casa-de-aventuras-version/apk/MiCasaDeAventuras-0.1.11.apk",
+  "sha256": "38cba1519f274ee40d5c57a574316695ecbbbba7309e7838cd48ab66c50a7d13",
   "bytes": 1267089,
   "novedades": [
-    "En Compromisos de pago eliges desde qué mes y hasta qué mes mirar",
-    "Nuevo estado «No pagado», que reúne todo lo que deben las familias",
-    "Con más de un mes, ves un resumen por niño con su deuda total"
+    "Botón «Aplicar mora»: sube el valor un 5% después de confirmar",
+    "Modificar a mano el monto de cualquier cobro, con su motivo",
+    "Descuentos para un niño directamente desde su ficha",
+    "Si el vencimiento cae en fin de semana o feriado, pasa al día hábil siguiente"
   ]
 }

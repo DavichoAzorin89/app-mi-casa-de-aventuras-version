@@ -1,13 +1,12 @@
 {
-  "build": 1012,
-  "version": "0.1.12",
-  "apk": "https://raw.githubusercontent.com/DavichoAzorin89/app-mi-casa-de-aventuras-version/apk/MiCasaDeAventuras-0.1.12.apk",
-  "sha256": "97681ee3d43e768f39cc6ff2565d08bd08be046b22d2ed6da361493113bf7e4f",
-  "bytes": 1271185,
+  "build": 1013,
+  "version": "0.1.13",
+  "apk": "https://raw.githubusercontent.com/DavichoAzorin89/app-mi-casa-de-aventuras-version/apk/MiCasaDeAventuras-0.1.13.apk",
+  "sha256": "2d0e8e457c8a77a29585bd59e02c2d004e77f6dd77290cc11e772e68c5f7736e",
+  "bytes": 1275361,
   "novedades": [
-    "Un solo cuadro con los precios por curso y jornada",
-    "Nueva pantalla «Cambio de año», en Cursos, para preparar el 2027",
-    "Los niños con ingreso futuro quedan «por ingresar» hasta su fecha",
-    "Al archivar a un niño, avisa si su familia debe"
+    "La app ahora también funciona en iPhone",
+    "Las listas y fechas se ven igual en todos los teléfonos",
+    "Más estable al pasar de una ventana a otra sección"
   ]
 }

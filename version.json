@@ -1,13 +1,13 @@
 {
-  "build": 1011,
-  "version": "0.1.11",
-  "apk": "https://raw.githubusercontent.com/DavichoAzorin89/app-mi-casa-de-aventuras-version/apk/MiCasaDeAventuras-0.1.11.apk",
-  "sha256": "38cba1519f274ee40d5c57a574316695ecbbbba7309e7838cd48ab66c50a7d13",
-  "bytes": 1267089,
+  "build": 1012,
+  "version": "0.1.12",
+  "apk": "https://raw.githubusercontent.com/DavichoAzorin89/app-mi-casa-de-aventuras-version/apk/MiCasaDeAventuras-0.1.12.apk",
+  "sha256": "97681ee3d43e768f39cc6ff2565d08bd08be046b22d2ed6da361493113bf7e4f",
+  "bytes": 1271185,
   "novedades": [
-    "Botón «Aplicar mora»: sube el valor un 5% después de confirmar",
-    "Modificar a mano el monto de cualquier cobro, con su motivo",
-    "Descuentos para un niño directamente desde su ficha",
-    "Si el vencimiento cae en fin de semana o feriado, pasa al día hábil siguiente"
+    "Un solo cuadro con los precios por curso y jornada",
+    "Nueva pantalla «Cambio de año», en Cursos, para preparar el 2027",
+    "Los niños con ingreso futuro quedan «por ingresar» hasta su fecha",
+    "Al archivar a un niño, avisa si su familia debe"
   ]
 }

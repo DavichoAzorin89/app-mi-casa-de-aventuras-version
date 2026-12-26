@@ -1,12 +1,12 @@
 {
-  "build": 1013,
-  "version": "0.1.13",
-  "apk": "https://raw.githubusercontent.com/DavichoAzorin89/app-mi-casa-de-aventuras-version/apk/MiCasaDeAventuras-0.1.13.apk",
-  "sha256": "2d0e8e457c8a77a29585bd59e02c2d004e77f6dd77290cc11e772e68c5f7736e",
-  "bytes": 1275361,
+  "build": 1014,
+  "version": "0.1.14",
+  "apk": "https://raw.githubusercontent.com/DavichoAzorin89/app-mi-casa-de-aventuras-version/apk/MiCasaDeAventuras-0.1.14.apk",
+  "sha256": "f080126b9ef67191ea269f7d3f7f44b50aad537a13200b1309f9e3538cdf3b5e",
+  "bytes": 1279457,
   "novedades": [
-    "La app ahora también funciona en iPhone",
-    "Las listas y fechas se ven igual en todos los teléfonos",
-    "Más estable al pasar de una ventana a otra sección"
+    "Descarga la asistencia de un curso completo o de un solo niño",
+    "Elige cualquier mes con registros",
+    "Los meses anteriores se conservan aunque el niño cambie de curso o se retire"
   ]
 }
